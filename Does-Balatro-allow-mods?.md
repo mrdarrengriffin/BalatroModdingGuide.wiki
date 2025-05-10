@@ -2,7 +2,7 @@ Although there is no native support for mods within Balatro, [Steammodded](https
 
 An "injector" is something that hooks into the LÖVE 2d game during runtime which allows modular patching of the game. Steammoodded then uses Lovely to provide mod support for Balatro
 
-# Will Balatro ever get native mod support
+# Will Balatro ever get native mod support?
 Likely not. localthunk shared his thoughts on adding a native mod interface in Discord:
 > I won’t be adding any kind of modding interface
 >
@@ -24,7 +24,6 @@ In other discussions with the community, localthunk also mentions the following:
 > the existence of mods doesn't bother me at all
 
 *- localthunk - 6th May 2025 ([Source](https://discord.com/channels/1116389027176787968/1365141081569755187/1369189606565740569))*
-
 
 > I'm not anti mod, I love that it's fostered a great community
 
