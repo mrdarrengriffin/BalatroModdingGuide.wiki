@@ -1,4 +1,4 @@
-### Yes!
+**Yes! 🎉**
 
 Although there is no native support for mods within Balatro, [Steammodded](https://github.com/Steamodded/smods) exists to bring mod support to Balatro. Since the game is built using [LÖVE 2d](https://love2d.org/), mods are possible thanks to the [Lovely](https://github.com/ethangreen-dev/lovely-injector) injector. 
 
